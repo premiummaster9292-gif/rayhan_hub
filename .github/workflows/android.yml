@@ -1,6 +1,6 @@
 name: Build Rayhan Hub APK
 
-on:
+"on":
 push:
 branches:
 - main
